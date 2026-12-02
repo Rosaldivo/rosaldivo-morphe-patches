@@ -1,3 +1,9 @@
+## [1.2.2-dev.1](https://github.com/Rosaldivo/rosaldivo-morphe-patches/compare/v1.2.1...v1.2.2-dev.1) (2026-12-02)
+
+### 🐛 Bug Fixes
+
+* **YouTube Music:** Remove the `Keep autoplay setting` patch ([81d009e](https://github.com/Rosaldivo/rosaldivo-morphe-patches/commit/81d009e7cb157c4c1e8a37f17634914b0f4bca9c))
+
 ## [1.2.1](https://github.com/Rosaldivo/rosaldivo-morphe-patches/compare/v1.2.0...v1.2.1) (2026-11-19)
 
 ### 🐛 Bug Fixes
