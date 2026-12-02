@@ -1,3 +1,9 @@
+## [1.2.3](https://github.com/Rosaldivo/rosaldivo-morphe-patches/compare/v1.2.2...v1.2.3) (2026-12-02)
+
+### 🐛 Bug Fixes
+
+* **YouTube Music:** Remove the `No mix for single songs` patch ([e1d8cb2](https://github.com/Rosaldivo/rosaldivo-morphe-patches/commit/e1d8cb2cc107189461fbf3fbe260677bbfd8ee64))
+
 ## [1.2.3-dev.1](https://github.com/Rosaldivo/rosaldivo-morphe-patches/compare/v1.2.2...v1.2.3-dev.1) (2026-12-02)
 
 ### 🐛 Bug Fixes
