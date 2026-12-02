@@ -9,6 +9,10 @@ Small patches that are meant to be applied together with the official Morphe pat
 - **Playlist track tap action** (YouTube Music): tapping a track inside a playlist or album
   plays only that track, or adds it to the end of the queue, instead of replacing the queue
   with the whole playlist. Pick the behavior with the patch option `Tap action`.
+- **No automatic mix** (YouTube Music): playing a single song (tapped in search results or on
+  the home page) no longer fills the queue with a mix. The mix becomes the autoplay songs
+  instead, so the Autoplay setting decides whether it plays after the song. 'Start mix',
+  playlists and albums are not changed. The patch has no options.
 
 ### How to use these patches
 
