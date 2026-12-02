@@ -38,4 +38,28 @@ internal object Constants {
             )
         )
     )
+
+    /**
+     * Versions for the `No automatic mix` patch.
+     * 9.46.51 was run on a phone. 9.40.51 only patches without errors.
+     */
+    val COMPATIBILITY_YOUTUBE_MUSIC_NO_AUTOMATIC_MIX = Compatibility(
+        name = "YouTube Music",
+        packageName = "com.google.android.apps.youtube.music",
+        apkFileType = COMPATIBILITY_YOUTUBE_MUSIC.apkFileType,
+        appIconColor = COMPATIBILITY_YOUTUBE_MUSIC.appIconColor,
+        signatures = COMPATIBILITY_YOUTUBE_MUSIC.signatures,
+        targets = listOf(
+            AppTarget(
+                version = "9.46.51",
+                minSdk = 28,
+                isExperimental = true,
+            ),
+            AppTarget(
+                version = "9.40.51",
+                minSdk = 26,
+                isExperimental = true,
+            )
+        )
+    )
 }
