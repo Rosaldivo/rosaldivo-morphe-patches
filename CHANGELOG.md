@@ -1,3 +1,9 @@
+## [1.3.0](https://github.com/Rosaldivo/rosaldivo-morphe-patches/compare/v1.2.3...v1.3.0) (2026-12-02)
+
+### ✨ New Features
+
+* **YouTube Music:** Add `No automatic mix` patch ([b64f180](https://github.com/Rosaldivo/rosaldivo-morphe-patches/commit/b64f18072ef6d5e33e0b2b4bfd0788ca699f5fc3))
+
 ## [1.3.0-dev.1](https://github.com/Rosaldivo/rosaldivo-morphe-patches/compare/v1.2.3...v1.3.0-dev.1) (2026-12-02)
 
 ### ✨ New Features
